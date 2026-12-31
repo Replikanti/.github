@@ -98,7 +98,7 @@ jobs:
           username: ${{ secrets.ALERT_EMAIL_USER }}
           password: ${{ secrets.ALERT_EMAIL_PASSWORD }}
           subject: '🚨 GitHub PAT Token Expiring in ${{ steps.check.outputs.days_until }} days'
-          to: ylohnitram@gmail.com
+          to: martin@replikanti.dev
           from: GitHub Actions Alert
           body: |
             GitHub Fine-grained PAT token expires in ${{ steps.check.outputs.days_until }} days (November 9, 2026).
