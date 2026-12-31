@@ -3,7 +3,7 @@
 <img src="https://raw.githubusercontent.com/Replikanti/.github/main/profile/assets/banner.svg" alt="Replikanti, agent-driven debugging and market research" width="100%">
 
 [![Website](https://img.shields.io/badge/Web-replikanti.dev-1e2329?style=flat-square&logo=googlechrome&logoColor=white)](https://replikanti.dev)
-[![Email](https://img.shields.io/badge/Mail-ylohnitram%40gmail.com-1e2329?style=flat-square&logo=gmail&logoColor=white)](mailto:ylohnitram@gmail.com)
+[![Email](https://img.shields.io/badge/Mail-martin%40replikanti.dev-1e2329?style=flat-square&logo=gmail&logoColor=white)](mailto:martin@replikanti.dev)
 [![Boneli](https://img.shields.io/badge/Boneli-agent_debugging-f6465d?style=flat-square)](https://github.com/Replikanti/boneli)
 [![MIE](https://img.shields.io/badge/MIE-BTC_research-F7931A?style=flat-square&logo=bitcoin&logoColor=white)](https://github.com/Replikanti/mie)
 [![Agentis](https://img.shields.io/badge/Agentis-agent_runtime-0ecb81?style=flat-square)](https://github.com/Replikanti/agentis)
@@ -56,7 +56,7 @@ infra:      GitHub Actions, Docker, Terraform
 
 ### Work with us
 
-We take on work in agent automation and trading infrastructure. Write to us through the [contact form](https://replikanti.dev/contact.html) or at ylohnitram@gmail.com.
+We take on work in agent automation and trading infrastructure. Write to us through the [contact form](https://replikanti.dev/contact.html) or at martin@replikanti.dev.
 
 ---
 
